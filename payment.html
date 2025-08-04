@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QR Code Payment</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .payment-container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+    }
+
+    .payment-container h1 {
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #333;
+    }
+
+    .qr-code {
+      width: 250px;
+      height: 250px;
+      object-fit: contain;
+      margin-bottom: 20px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+
+    .instructions {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 30px;
+      background-color: #5865F2;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: background-color 0.3s ease;
+      font-size: 16px;
+    }
+
+    .button:hover {
+      background-color: #4752c4;
+    }
+
+    @media (max-width: 500px) {
+      .qr-code {
+        width: 180px;
+        height: 180px;
+      }
+      .payment-container {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="payment-container">
+    <h1>Scan to Pay</h1>
+    <img class="qr-code" src="Screenshot 2025-06-19 151517.png" alt="Payment QR Code" />
+    <p class="instructions">
+      Please scan this QR code using your preferred banking or payment app to complete your purchase.
+    </p>
+    <a href="https://t.me/seyha_169" class="button" target="_blank" rel="noopener noreferrer">
+      💬 Contact Admin on Telegram
+    </a>
+  </div>
+</body>
+</html>

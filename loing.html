@@ -1,0 +1,111 @@
+<!DOCTYPE html><html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin Login</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Arial', sans-serif;
+            color: #00f0ff;
+        }.circle-loader {
+        position: relative;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(0,0,0,0.8), transparent);
+        animation: spin 10s linear infinite;
+        box-shadow: 0 0 30px #00f0ff;
+    }
+
+    .circle-loader::before {
+        content: "";
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        border-radius: 50%;
+        border: 3px dashed #00f0ff;
+        animation: dash 20s linear infinite;
+    }
+
+    @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes dash {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(-360deg); }
+    }
+
+    .login-box {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 200px;
+        text-align: center;
+    }
+
+    .login-box h2 {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    .login-box input {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 20px;
+        outline: none;
+        background: #111;
+        color: #00f0ff;
+    }
+
+    .login-box a {
+        display: block;
+        margin: 10px 0;
+        font-size: 14px;
+        color: #00f0ff;
+        text-decoration: none;
+    }
+
+    .login-box button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 20px;
+        background: #00f0ff;
+        color: #000;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .login-box button:hover {
+        background: #00c8dd;
+    }
+</style>
+
+</head>
+<body>
+    <div class="circle-loader"></div>
+    <div class="login-box">
+        <h2>Login </h2>
+        <input type="email" placeholder="Email or Phone number">
+        <input type="password" placeholder="Password">
+        <a href="#">Forgot your password?</a>
+        <button type="reset">Submit</button>
+        <a href="#">No account? Register</a>
+    </div>
+</body>
+</html>
